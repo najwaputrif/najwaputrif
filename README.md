@@ -3,6 +3,7 @@
 # 👋 Hi, I'm Najwa Putri Faradila
 
 **Statistics graduate, Universitas Indonesia**
+
 I build dashboards, automate reporting, and validate data so teams can trust and act on it.
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
